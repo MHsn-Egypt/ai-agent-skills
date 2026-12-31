@@ -27,9 +27,8 @@ Available Skills
 
 1. MK Creative and IT Operations
 
-Skill ID: "mk-creative-ops"
-
-Location: ".agents/skills/mk-creative-ops/"
+- Skill ID: "mk-creative-ops"
+- Location: ".agents/skills/mk-creative-ops/"
 
 A professional skill that applies structured working standards to creative design, print production, packaging, promotional videos, social media advertising, digital marketing, and IT support.
 
@@ -114,10 +113,9 @@ Repository: "ai-agent-skills" (https://github.com/MHsn-Egypt/ai-agent-skills)
 
 Building practical, reusable, and reliable skills for professional AI-assisted work.
 
-القسم العربي:
-تعريف المكتبة، الرؤية، المهارات، التوافق، المساهمة.
+---
 
-التوثيق باللغة العربية:
+التوثيق باللغة العربية
 
 نبذة عن المكتبة
 
@@ -140,15 +138,26 @@ Building practical, reusable, and reliable skills for professional AI-assisted w
 
 المهارات المتاحة
 
-MK Creative and IT Operations
+1. MK Creative and IT Operations
+
+المعرّف: "mk-creative-ops"
+
+المسار: ".agents/skills/mk-creative-ops/"
 
 مهارة مخصصة لتطبيق معايير العمل الاحترافية في التصميم الجرافيكي، والطباعة والتغليف، وإنتاج الفيديو، والإعلانات الرقمية، والدعم الفني.
 
-تعتمد على الدقة، والحفاظ على الأصول الأصلية، ودعم العربية والإنجليزية، ومراعاة اتجاه الكتابة من اليمين إلى اليسار، والتحقق من جودة المخرجات قبل التسليم.
+تعتمد على الدقة، والحفاظ على الأصول الأصلية والمواد المقدمة، ودعم العربية والإنجليزية، ومراعاة اتجاه الكتابة من اليمين إلى اليسار، والتحقق من جودة المخرجات قبل التسليم.
+
+"عرض ملف المهارة" (.agents/skills/mk-creative-ops/SKILL.md)
 
 التوافق مع المنصات
 
-صُممت المكتبة لتكون قابلة للتكييف مع بيئات وكلاء الذكاء الاصطناعي المختلفة، ومنها Google Antigravity وClaude Code وOpenAI Codex.
+صُممت المكتبة لتكون قابلة للتكييف مع بيئات وكلاء الذكاء الاصطناعي المختلفة، ومنها:
+
+- Google Antigravity
+- Claude Code
+- OpenAI Codex
+- وغيرها من البيئات المتوافقة.
 
 ولا يُعتبر التوافق مع أي منصة مؤكدًا إلا بعد اختبار المهارة عليها فعليًا.
 
@@ -156,7 +165,7 @@ MK Creative and IT Operations
 
 الإنجليزية هي اللغة الأساسية للبيانات الوصفية والتوثيق التقني، مع دعم العربية في الشرح والتعليمات وسير العمل الذي يتطلبها.
 
-وتُراعى لغة المستخدم وطبيعة المهمة عند تنفيذ المهارات.
+وتُراعى لغة المستخدم وطبيعة المهمة عند تنفيذ المهارات، مع الاهتمام بدعم اتجاه الكتابة من اليمين إلى اليسار عند الحاجة.
 
 المساهمة والتطوير
 
