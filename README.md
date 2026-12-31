@@ -69,7 +69,6 @@ Skills may be adapted for different AI development environments and agent platfo
 Compatibility is not assumed merely because a platform is listed. Each skill and platform combination should be tested before being described as verified.
 
 Repository Structure
-
 ai-agent-skills/
 │
 ├── README.md
