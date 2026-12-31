@@ -69,6 +69,9 @@ Skills may be adapted for different AI development environments and agent platfo
 Compatibility is not assumed merely because a platform is listed. Each skill and platform combination should be tested before being described as verified.
 
 Repository Structure
+The repository is organized as follows:
+
+```text
 ai-agent-skills/
 │
 ├── README.md
@@ -81,6 +84,7 @@ ai-agent-skills/
 ├── docs/
 ├── templates/
 └── CONTRIBUTING.md
+```
 
 Additional documentation, examples, references, and validation tests may be added as the library grows.
 
